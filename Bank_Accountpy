@@ -1,0 +1,99 @@
+class Bank_Account:
+    #constructor
+
+    def __init__(self,passport,drivers_license,EU_identity_card,utility_bill,telephone_bill,council_tax_bill,mortgage_statement,tenancy_agreement):
+        self.passport = passport
+        self.drivers_license = drivers_license
+        self.EU_identity_card = EU_identity_card
+        self.utility_bill = utility_bill
+        self.telephone_bill = telephone_bill
+        self.council_tax_bill = council_tax_bill
+        self.mortgate_statement = mortgage_statement
+        self.tenancy_agreement = tenancy_agreement
+
+    def increase(self):
+        self.telephone_bill+=1
+    def decrease(self):
+        self.telephone_bill-=1
+
+    def increase1(self):
+        self.utility_bill+=1
+    def decrease1(self):
+        self.utility_bill-=1
+    
+    def increase2(self):
+        self.council_tax_bill+=1
+    def decrease2(self):
+        self.council_tax_bill-=1
+    
+    def increase3(self):
+        self.mortgage_statement+=1
+    def decrease3(self):
+        self.mortgage_statement-=1
+    
+    def increase4(self):
+        self.tenancy_agreement+=1
+    def decrease4(self):
+        self.tenancy_agreement-=1
+
+    def print_details(self):
+        print("This is my passport:",self.passport)
+        print("This is my EU identity card", self.EU_identity_card)
+        print("This is my utility bill", self.utility_bill)
+        print("This is my telephone bill", self.telephone_bill)
+        print("This is my council tax bill", self.council_tax_bill)
+        print("This is my mortgate statement", self.mortgage_statement)
+
+class Senior_Account(Bank_Account):
+    #constructor for Senior Account
+
+    def __init__(self,passport,drivers_license,EU_identity_card,utility_bill,telephone_bill,council_tax_bill,mortgage_statement,tenancy_agreement,proof_of_age,proof_of_address,photo_ID,national_insurance_number):
+        super().__init__(self,passport,drivers_license,EU_identity_card,utility_bill,telephone_bill,council_tax_bill,mortgage_statement,tenancy_agreement)
+        self.proof_of_age = proof_of_age
+        self.proof_of_address = proof_of_address
+        self.photo_ID = photo_ID
+        self.national_insurance_number = national_insurance_number
+
+    def increase(self):
+        self.proof_of_age+=1
+    def decrease(self):
+        self.proof_of_age-=1
+    
+    def print_details_Senior_Account(self):
+        print("This is my proof of age:",self.proof_of_age)
+        print("This is my proof of address:",self.proof_of_address)
+        print("This is my photo ID:",self.photo_ID)
+        print("This is my national insurance number:",self.national_insurance_number)
+Senior_Account1 = Senior_Account("British_Passport","Category_B","I_do_not_have_this","Electricity_Bill","Mobile_Phone_bill","Standard_Council_Tax_bill","monthly","fixed_term","birth certificate","rental agreement","UK_Photo_ID","123456")
+
+Senior_Account1.print_details()
+Senior_Account1.print_details_Senior_Account()
+
+
+class Savings_Account(Bank_Account):
+    #constructor for Savings Account
+
+    def __init__(self,passport,drivers_license,EU_identity_card,utility_bill,telephone_bill,council_tax_bill,mortgage_statement,tenancy_agreement,emergency_fund,short_term_savings_goals,rainy_day_money,money_set_aside_for_big_purchases,safe_and_easily_accessible_funds):
+        super().__init__(self,passport,drivers_license,EU_identity_card,utility_bill,telephone_bill,council_tax_bill,mortgage_statement,tenancy_agreement)
+        self.emergency_fund = emergency_fund
+        self.short_term_savings_goals = short_term_savings_goals
+        self.rainy_day_money = rainy_day_money
+        self.money_set_aside_for_big_purchases = money_set_aside_for_big_purchases
+        self.safe_and_easily_accessible_funds = safe_and_easily_accessible_funds
+    
+    def increase(self):
+        self.emergency_fund+=1
+    def decrease(self):
+        self.emergency_fund-=1
+    
+    def print_details_Savings_Account(self):
+        print("This is my emergency fund:",self.emergency_fund)
+        print("This is my short term savings goals:",self.short_term_savings_goals)
+        print("This is my rainy day money:",self.rainy_day_money)
+        print("This is my money set aside for big purchases:",self.money_set_aside_for_big_purchases)
+        print("This is safe and easily accessible funds:",self.safe_and_easily_accessible_funds)
+Savings_Account1 = Savings_Account("British_Passport","Category_B","I_do_not_have_this","Electricity_Bill","Mobile_Phone_bill","Standard_Council_Tax_bill","monthly","fixed_term","£50","buy a house","£28","£2000","£100000")
+   
+
+
+
